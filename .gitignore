@@ -46,3 +46,5 @@ Desktop.ini
 # === Misc ===
 *.tmp
 *~
+*.slnx
+.vsconfig

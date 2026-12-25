@@ -12,20 +12,23 @@ Unreal Engine + C++. Module name: `BodycamHorrorGame`.
 
 Update this section at the end of every session.
 
-**Now: upgrading from UE 5.6 to UE 5.9** on branch `upgrade/ue-5.9`, in the folder `BodycamHorrorGame_UE59`.
+**Now: hands and pistol integration.** UE 5.9 and the Unreal MCP connection both work.
+`BodycamHorrorGame_UE59` is now the main working folder, on branch `upgrade/ue-5.9` until the upgrade is merged.
 The original 5.6 project is in `BodycamHorrorGame`. It is the backup: never edit it.
+
+Upgrade checklist:
 
 - [x] Commit hands and pistol work on `feature/pistol-component` (local commit, not pushed)
 - [x] Copy the project and create the upgrade branch
-- [ ] Confirm Visual Studio 2022 is 17.14 or newer
-- [ ] Install UE 5.9
-- [ ] Switch the copy to 5.9 and regenerate project files
-- [ ] Fix C++ build errors
-- [ ] Test movement, camera shake, flashlight, interaction, pistol
-- [ ] Enable the Unreal MCP plugin and connect Claude Code
+- [x] Confirm Visual Studio 2022 is 17.14 or newer
+- [x] Install UE 5.9
+- [x] Switch the copy to 5.9 and regenerate project files
+- [x] Fix C++ build errors
+- [x] Test movement, camera shake, flashlight, interaction, pistol
+- [x] Enable the Unreal MCP plugin and connect Claude Code
 - [ ] Merge the upgrade
 
-**Next after the upgrade:** hands and pistol integration. `SK_Hands` and `ABP_Hands` already exist in
+**Next task:** hands and pistol integration. `SK_Hands` and `ABP_Hands` already exist in
 `Content/BP/Hands/`, but check what state they are in before building on them. The goal is to attach the
 pistol to the hands with a socket. At the last documented session it was attached to `FPCamera` at a
 placeholder position.
@@ -77,7 +80,8 @@ Keep these decisions:
 ## Known leftovers
 
 - `BP_BodycamCharacter_OLD` is a leftover from the flashlight refactor and needs cleanup later
-- Untracked test doors: `BP_GeminiCinematicDoor`, `BP_SampleDoor`, `BP_TestAnimatedDoor`. Leave them until I decide.
+- Test doors: `BP_GeminiCinematicDoor`, `BP_SampleDoor`, `BP_TestAnimatedDoor`. The `Testing` level (`Content/Saves/Testing`)
+  uses `BP_GeminiCinematicDoor` and `BP_TestAnimatedDoor`.
 
 ## Later
 
